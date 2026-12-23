@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex,nofollow,noarchive">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://docs.google.com https://*.googleusercontent.com; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'">
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>מה קורה? · כניסה לצוות</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" data-login-style href="./login.css" />
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="logo">
+          <svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40">
+            <rect width="40" height="40" rx="12" fill="#3056cf" />
+            <path d="m7 26 6-17h5l-6 17Z M15 30l7-20h5l-7 20Z" fill="white" />
+            <circle cx="29.5" cy="25" r="3.5" fill="#87f2cd" />
+          </svg>
+          מה קורה?
+        </div>
+        <div class="context" id="context" hidden></div>
+      </header>
+
+      <section class="card" id="entry">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 440 385" width="100%" fill="none">
+            <defs>
+              <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1.2" fill="#c2d1fa" />
+              </pattern>
+              <linearGradient id="sun" x2="0" y2="1">
+                <stop stop-color="#ffd480" />
+                <stop offset="1" stop-color="#ffad75" />
+              </linearGradient>
+            </defs>
+            <rect width="440" height="385" fill="url(#dots)" />
+            <circle cx="314" cy="99" r="60" fill="url(#sun)" />
+            <path d="M0 224Q105 137 227 215T440 190V385H0Z" fill="#d4e1ff" />
+            <path d="M0 249 Q150 346 305 246T440 230V385H0Z" fill="#b5c9fc" />
+            <path d="M0 293Q106 196 304 317T440 282V385H0Z" fill="#93aff3" />
+            <g transform="rotate(-8 220 190)">
+              <rect x="115" y="108" width="218" height="197" rx="22" fill="#4a68b3" opacity=".22" />
+              <rect x="109" y="98" width="218" height="197" rx="22" fill="white" />
+              <path d="M109 120a22 22 0 0 1 22-22h174a22 22 0 0 1 22 22v30H109Z" fill="#3558cf" />
+              <path d="M151 85v30m134-30v30" stroke="#1e3179" stroke-width="11" stroke-linecap="round" />
+              <path
+                d="M174 163v118m44-118v118m44-118v118M124 200h188m-188 41h188"
+                stroke="#e3e9f5"
+                stroke-width="2"
+              />
+              <rect x="129" y="168" width="82" height="24" rx="7" fill="#d9e5ff" />
+              <path d="M144 180h48" stroke="#5072dd" stroke-width="5" stroke-linecap="round" />
+              <rect x="181" y="211" width="121" height="19" rx="6" fill="#96e3cf" />
+              <rect x="130" y="252" width="78" height="19" rx="6" fill="#cebff7" />
+              <circle cx="282" cy="180" r="10" fill="#f1ad56" />
+            </g>
+            <circle cx="306" cy="257" r="40" fill="#1fad93" stroke="#fff" stroke-width="6" />
+            <path
+              d="m289 256 11 11 21-23"
+              stroke="white"
+              stroke-width="7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M78 120v26M65 133h26m-19 96v16m-8-8h16M362 169v20m-10-10h20"
+              stroke="#5376d7"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+        <form id="login" method="post">
+          <h1 id="headline">כניסה לצוות</h1>
+          <p id="intro">הזינו את סיסמת הצוות כדי לפתוח את הלוח.</p>
+          <fieldset id="fields" disabled>
+            <label for="password" id="label">סיסמת הצוות</label>
+            <input dir="auto" type="password" id="password" autocomplete="current-password" required />
+            <button class="primary" id="submit">כניסה</button>
+          </fieldset>
+          <p class="error" role="alert" id="error" hidden></p>
+        </form>
+      </section>
+
+      <footer id="foot">הגיליונות נקראים בלבד · השינויים שלך נשמרים בדפדפן הזה</footer>
+    </main>
+  </body>
+</html>
